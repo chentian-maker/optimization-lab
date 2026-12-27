@@ -50,3 +50,23 @@ build.ninja
 *.a
 *.dll
 *.lib
+
+# Python virtual environments
+.venv/
+.venv_old_pc/
+
+# Local automation and private configuration
+/CampusNetworkAutoLogin/
+/GitHubAutoPush/
+
+# Local upgrade patch
+/optimization-lab-v0.2.patch
+
+# Local temporary files
+/comparison_results.csv
+/requirements_current.txt
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
