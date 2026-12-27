@@ -4,8 +4,19 @@ from optimization_lab.problems.zdt2 import ZDT2
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--config", help="NSGA-II JSON configuration")
+    parser.add_argument("--output", default="results/nsga2")
+    args = parser.parse_args()
+    if args.config:
+        from .runner import run
+        from .config import load_config
+        print("Results:", run(load_config(args.config), args.output))
+        return
+
     print("=" * 50)
-    print("Optimization-Lab v0.1")
+    print("Optimization-Lab v0.2")
     print("Multi-objective Optimization Research Platform")
     print("=" * 50)
 

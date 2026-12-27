@@ -1,0 +1,11 @@
+Individual,F1,F2,Domination_Count,Dominated_Set,Rank,Crowding_Distance
+A,1.0,7.0,0,"H,I",1,inf
+B,2.0,5.0,0,"F,H,I,J",1,1.0
+C,3.0,3.0,0,"F,G,H,I,J",1,1.0
+D,5.0,2.0,0,"G,H,I,J",1,1.0
+E,7.0,1.0,0,"H,I",1,inf
+F,4.0,6.0,2,"H,I",2,inf
+G,6.0,4.0,2,"H,I",2,inf
+H,7.0,7.0,8,I,3,inf
+I,8.0,8.0,9,,4,inf
+J,5.0,5.0,3,"H,I",2,2.0
